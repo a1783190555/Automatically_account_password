@@ -1,0 +1,63 @@
+2026-05-24 23:27:21,521 [INFO] ============================================================
+2026-05-24 23:27:21,521 [INFO] autofill 启动 admin=True pid=30652 log=C:\Users\17831\auto-typer\autofill.log
+2026-05-24 23:27:30,349 [INFO] on_start: mode_sel=自动 (推荐) text_mode=Real (VK+扫描码) char_delay=8 tab_delay=150 acct_len=10 pwd_len=8
+2026-05-24 23:27:35,461 [INFO] do_type: keys released, starting
+2026-05-24 23:27:35,461 [INFO] type_real start: len=10 delay=8ms
+2026-05-24 23:27:35,465 [INFO]   [0] real '2' vk=0x32 shift=False sent=2
+2026-05-24 23:27:35,477 [INFO]   [1] real '7' vk=0x37 shift=False sent=2
+2026-05-24 23:27:35,489 [INFO]   [2] real '5' vk=0x35 shift=False sent=2
+2026-05-24 23:27:35,501 [INFO]   [3] real '9' vk=0x39 shift=False sent=2
+2026-05-24 23:27:35,513 [INFO]   [4] real '0' vk=0x30 shift=False sent=2
+2026-05-24 23:27:35,525 [INFO]   [5] real '3' vk=0x33 shift=False sent=2
+2026-05-24 23:27:35,537 [INFO]   [6] real '0' vk=0x30 shift=False sent=2
+2026-05-24 23:27:35,549 [INFO]   [7] real '0' vk=0x30 shift=False sent=2
+2026-05-24 23:27:35,562 [INFO]   [8] real '6' vk=0x36 shift=False sent=2
+2026-05-24 23:27:35,574 [INFO]   [9] real '4' vk=0x34 shift=False sent=2
+2026-05-24 23:27:35,582 [INFO] type_real done: total_sent=20
+2026-05-24 23:27:35,582 [INFO] do_type: account sent=20
+2026-05-24 23:27:35,599 [INFO] press_key vk=0x09 mode=real
+2026-05-24 23:27:35,750 [INFO] do_type: Tab pressed, slept 150ms
+2026-05-24 23:27:35,750 [INFO] type_real start: len=8 delay=8ms
+2026-05-24 23:27:35,754 [INFO]   [0] real 'x' vk=0x58 shift=False sent=2
+2026-05-24 23:27:35,769 [INFO]   [1] real 'r' vk=0x52 shift=False sent=2
+2026-05-24 23:27:35,781 [INFO]   [2] real 'j' vk=0x4a shift=False sent=2
+2026-05-24 23:27:35,793 [INFO]   [3] real 'k' vk=0x4b shift=False sent=2
+2026-05-24 23:27:35,805 [INFO]   [4] real '6' vk=0x36 shift=False sent=2
+2026-05-24 23:27:35,817 [INFO]   [5] real '4' vk=0x34 shift=False sent=2
+2026-05-24 23:27:35,831 [INFO]   [6] real '9' vk=0x39 shift=False sent=2
+2026-05-24 23:27:35,844 [INFO]   [7] real '3' vk=0x33 shift=False sent=2
+2026-05-24 23:27:35,852 [INFO] type_real done: total_sent=16
+2026-05-24 23:27:35,852 [INFO] do_type: password sent=16
+2026-05-24 23:27:35,948 [INFO] press_key vk=0x0d mode=real
+2026-05-24 23:27:35,948 [INFO] do_type DONE: 完成 ✓ 账号=20 密码=16 (模式: Real (VK+扫描码))
+2026-05-24 23:27:41,181 [INFO] on_start: mode_sel=自动 (推荐) text_mode=Real (VK+扫描码) char_delay=8 tab_delay=150 acct_len=10 pwd_len=8
+2026-05-24 23:27:41,371 [INFO] do_type: keys released, starting
+2026-05-24 23:27:41,371 [INFO] type_real start: len=10 delay=8ms
+2026-05-24 23:27:41,376 [INFO]   [0] real '2' vk=0x32 shift=False sent=2
+2026-05-24 23:27:41,389 [INFO]   [1] real '7' vk=0x37 shift=False sent=2
+2026-05-24 23:27:41,401 [INFO]   [2] real '5' vk=0x35 shift=False sent=2
+2026-05-24 23:27:41,413 [INFO]   [3] real '9' vk=0x39 shift=False sent=2
+2026-05-24 23:27:41,425 [INFO]   [4] real '0' vk=0x30 shift=False sent=2
+2026-05-24 23:27:41,438 [INFO]   [5] real '3' vk=0x33 shift=False sent=2
+2026-05-24 23:27:41,450 [INFO]   [6] real '0' vk=0x30 shift=False sent=2
+2026-05-24 23:27:41,463 [INFO]   [7] real '0' vk=0x30 shift=False sent=2
+2026-05-24 23:27:41,475 [INFO]   [8] real '6' vk=0x36 shift=False sent=2
+2026-05-24 23:27:41,488 [INFO]   [9] real '4' vk=0x34 shift=False sent=2
+2026-05-24 23:27:41,496 [INFO] type_real done: total_sent=20
+2026-05-24 23:27:41,496 [INFO] do_type: account sent=20
+2026-05-24 23:27:41,513 [INFO] press_key vk=0x09 mode=real
+2026-05-24 23:27:41,663 [INFO] do_type: Tab pressed, slept 150ms
+2026-05-24 23:27:41,663 [INFO] type_real start: len=8 delay=8ms
+2026-05-24 23:27:41,667 [INFO]   [0] real 'x' vk=0x58 shift=False sent=2
+2026-05-24 23:27:41,679 [INFO]   [1] real 'r' vk=0x52 shift=False sent=2
+2026-05-24 23:27:41,691 [INFO]   [2] real 'j' vk=0x4a shift=False sent=2
+2026-05-24 23:27:41,703 [INFO]   [3] real 'k' vk=0x4b shift=False sent=2
+2026-05-24 23:27:41,715 [INFO]   [4] real '6' vk=0x36 shift=False sent=2
+2026-05-24 23:27:41,727 [INFO]   [5] real '4' vk=0x34 shift=False sent=2
+2026-05-24 23:27:41,739 [INFO]   [6] real '9' vk=0x39 shift=False sent=2
+2026-05-24 23:27:41,752 [INFO]   [7] real '3' vk=0x33 shift=False sent=2
+2026-05-24 23:27:41,760 [INFO] type_real done: total_sent=16
+2026-05-24 23:27:41,760 [INFO] do_type: password sent=16
+2026-05-24 23:27:41,857 [INFO] press_key vk=0x0d mode=real
+2026-05-24 23:27:41,857 [INFO] do_type DONE: 完成 ✓ 账号=20 密码=16 (模式: Real (VK+扫描码))
+2026-05-24 23:27:56,303 [INFO] autofill 退出
